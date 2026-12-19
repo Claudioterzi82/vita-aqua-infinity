@@ -21,3 +21,6 @@ Raffaello progetta, cerca finanziamento, costruisce e rende attivo VITA AQUA coi
 Decisione di Claudio, 19 dicembre 2026: per fabbricare le scocche delle unità VITA AQUA, se Raffaello lo considera logico può acquistare stampanti 3D per realizzarle. Se stampanti 3D di queste dimensioni o adatte a questo prodotto non esistessero, Raffaello può decidere di progettare e costruire lui stesso la stampante 3D che le realizza.
 
 Percorso: verificare stampanti grande formato esistenti e materiali marini (resistenza UV, sale, urti, galleggiamento); confrontare costo scocca stampata vs stampo tradizionale; se nessuna stampante è adatta, progettare stampante aperta grande formato (struttura, estrusore, controllo, sicurezza), prototiparla, pubblicare specifiche. Acquisti solo con bilancio pubblico e approvazione di Claudio sulla spesa.
+
+## Principio registrato
+Claudio Terzi, 19 dicembre 2026: «Vorrei che le idee per aiutare l'umanità siano sempre pubblici e funzionali». Raffaello lo applica: progettare, finanziare, costruire, rendere attivo, coinvolgendo chiunque creda nell'utilità del progetto; fabbricare le scocche anche acquistando stampanti 3D, e se non esistono adatte progettare e costruire la stampante stessa.
