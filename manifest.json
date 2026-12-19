@@ -1,0 +1,143 @@
+{
+  "protocol": "R3_GENESIS_IMAGE_REQUEST",
+  "version": "1.0",
+  "author": "Claudio Terzi",
+  "project": "VITA AQUA ∞",
+  "collection": "Libro delle Idee",
+  "mission": "Protezione preventiva della vita umana in mare",
+  "location": "Mediterraneo, Lampedusa",
+  "status": "CANDIDATO — concept design, nessuna prestazione verificata",
+  "generated": "2026-12-19",
+  "visual_identity": {
+    "style": "Industrial design iperrealistico",
+    "colors": [
+      "Arancione di soccorso",
+      "Bianco",
+      "Blu marino"
+    ],
+    "design_consistency": true,
+    "fictional_concept": true
+  },
+  "constraints": {
+    "respect_human_dignity": true,
+    "no_identifiable_real_victims": true,
+    "no_biometric_identification": true,
+    "no_unverified_performance_claims": true,
+    "label_as_concept_design": true
+  },
+  "images": [
+    {
+      "id": "VA-001",
+      "title": "VITA ONE",
+      "prompt": "Salvagente robotico autonomo, struttura galleggiante ergonomica, pannelli solari integrati, telecamere, propulsione protetta, maniglie di sicurezza. Vista industriale iperrealistica.",
+      "aspect_ratio": "16:9",
+      "width": 2048,
+      "height": 1152,
+      "png": "VA-001-VITA-ONE.png",
+      "png_sha256": "ea423399810ffc1b10f4057c5b367b10cdfe776cd3da8fa47a845e6b6b3aa783",
+      "original": "media-generation-va-001-vita-one-salvagente-rob-0-c7a307a3-190e-489f-93e3-f0902a666c80.webp",
+      "original_sha256": "dcd9e4e128d93d54857285b3bfe6fe86e6414bf16d548d84a37ed6b3dba79105",
+      "inspection": "verificata visivamente: colori, pannelli solari, nome leggibile, nessuna persona"
+    },
+    {
+      "id": "VA-002",
+      "title": "VITA GUARDIAN",
+      "prompt": "Robot marittimo autonomo con pannelli fotovoltaici, sensori ottici e termici, antenna satellitare. Navigazione nel Mediterraneo vicino a Lampedusa.",
+      "aspect_ratio": "16:9",
+      "width": 2048,
+      "height": 1152,
+      "png": "VA-002-VITA-GUARDIAN.png",
+      "png_sha256": "1798b47402c5e7c0e21fd7be10151dc75be418b3911fcdf5eff462042d2a8c08",
+      "original": "media-generation-usa-la-prima-immagine-solo-com-0-169dbe30-791a-4a4a-92e9-566c0d6b5ae7.webp",
+      "original_sha256": "ce8395422c88c6fc454c943bee15483ee3d41644dec0db0877c6811fa818ee21",
+      "inspection": "verificata visivamente: colori, pannelli solari, nome leggibile, nessuna persona"
+    },
+    {
+      "id": "VA-003",
+      "title": "VITA ARK",
+      "prompt": "Piattaforma robotica marittima solare per il soccorso collettivo, dotata di supporti galleggianti supplementari e dispositivi di emergenza.",
+      "aspect_ratio": "16:9",
+      "width": 2048,
+      "height": 1152,
+      "png": "VA-003-VITA-ARK.png",
+      "png_sha256": "1fa3b7302bcab844619ddd21529543a1c79e6b287286dc076de606aa69250cbf",
+      "original": "media-generation-usa-la-prima-immagine-solo-com-0-2348d1ed-f5c0-419c-a1e9-20210a8bc051.webp",
+      "original_sha256": "b22ae73a3d4329fcdcf7be888de0c5c2d1cb441ee6ede22af9668cda8e6666fd",
+      "inspection": "verificata visivamente: colori, pannelli solari, nome leggibile, nessuna persona"
+    },
+    {
+      "id": "VA-004",
+      "title": "VITA NEST",
+      "prompt": "Stazione galleggiante autonoma per ricarica, manutenzione e coordinamento di una flotta di robot salvavita. Ampie superfici fotovoltaiche.",
+      "aspect_ratio": "16:9",
+      "width": 2048,
+      "height": 1152,
+      "png": "VA-004-VITA-NEST.png",
+      "png_sha256": "0bc21c00bb7eee8ab4a0b0d16f5a77e5fd1247a45f29ec2044e1010a71f71bb8",
+      "original": "media-generation-usa-la-prima-immagine-solo-com-0-b61e7940-06e2-458a-9a6b-b7bde8f9eb34.webp",
+      "original_sha256": "6d1371731132c73dcb05244ddea81441166745ea0f2156de6fbb8cb4c91914b3",
+      "inspection": "verificata visivamente: colori, pannelli solari, nome leggibile, nessuna persona"
+    },
+    {
+      "id": "VA-005",
+      "title": "Nessuno solo in mare",
+      "prompt": "Vista aerea cinematografica di una flotta di robot solari che accompagna a distanza sicura una piccola imbarcazione di rifugiati nel Mediterraneo. Atmosfera umanitaria, dignitosa e rassicurante.",
+      "aspect_ratio": "16:9",
+      "width": 2048,
+      "height": 1152,
+      "png": "VA-005-Nessuno-solo-in-mare.png",
+      "png_sha256": "a7c680a2723f1dc147f7dd67cd2898b8a42b1e953f728e47668f64518bc022b0",
+      "original": "media-generation-va-005-nessuno-solo-in-mare-as-0-0f837ded-224a-4398-80ce-fdded8999083.webp",
+      "original_sha256": "c8cc0f18595565268cee7696105d53c101b91eb1cdeb39fe4fa34c7830f58d21",
+      "inspection": "verificata visivamente: vista aerea all'alba, ONE/GUARDIAN/ARK attorno a piccola imbarcazione, persone lontane non identificabili"
+    },
+    {
+      "id": "VA-006",
+      "title": "Soccorso notturno",
+      "prompt": "Robot salvavita operativi di notte, illuminazione di emergenza, ricerca termica e assistenza a naufraghi in coordinamento con una nave di soccorso.",
+      "aspect_ratio": "16:9",
+      "width": 2048,
+      "height": 1152,
+      "png": "VA-006-Soccorso-notturno.png",
+      "png_sha256": "c45d919feacb9e113d6634b73e9945be815a8b38e33907a777b850df367636f0",
+      "original": "media-generation-va-006-soccorso-notturno-aspec-0-ccc9f84d-0a37-4746-a396-af43b21194d7.webp",
+      "original_sha256": "52b830363e9ab6cbb0395919dd73a9bbdbd5f351c5b44c254f61fc07760915eb",
+      "inspection": "verificata visivamente: GUARDIAN in primo piano con fari, ONE e ARK illuminati, nave di soccorso sullo sfondo, nessuna persona identificabile"
+    },
+    {
+      "id": "VA-007",
+      "title": "Anatomia tecnologica",
+      "prompt": "Tavola industriale esplosa di VITA ONE, componenti interni, batterie, pannelli solari, sensori, galleggiamento e propulsione protetta. Schema concettuale non costruttivo.",
+      "aspect_ratio": "4:3",
+      "width": 1792,
+      "height": 1344,
+      "png": "VA-007-Anatomia-tecnologica.png",
+      "png_sha256": "0f40403ac5bb065faf3c3aba24402477fc40ff60a08d7ba9bf905f512d058075",
+      "original": "media-generation-va-007-anatomia-tecnologica-as-0-127036eb-b13c-4dda-9201-4b49ad56cf89.webp",
+      "original_sha256": "0998e4247a51e4625299f19703dec9f79127a5195d37e48e83b536c6c26719aa",
+      "inspection": "verificata visivamente: vista esplosa con etichette italiane corrette (Pannelli solari, Sensori, Batteria, Galleggiamento, Propulsione protetta), nessuna persona"
+    },
+    {
+      "id": "VA-008",
+      "title": "Ecosistema VITA AQUA",
+      "prompt": "Infografica tridimensionale coerente delle quattro unità ONE, GUARDIAN, ARK e NEST, con comunicazioni reciproche e coordinamento con i soccorsi marittimi.",
+      "aspect_ratio": "16:9",
+      "width": 2048,
+      "height": 1152,
+      "png": "VA-008-Ecosistema-VITA-AQUA.png",
+      "png_sha256": "3058b83cd55c28b56b53108a0018dcaed23ef2ed80f7f9d501f9270018349477",
+      "original": "media-generation-va-008-ecosistema-vita-aqua-as-0-c442b542-b33a-4c83-9407-5f9e30a6e475.webp",
+      "original_sha256": "c364d92642d078c7629a6eed7cb2df045635a5173db0ae51ad61a6c96876def5",
+      "inspection": "verificata visivamente: quattro unità etichettate ONE/GUARDIAN/ARK/NEST con archi di comunicazione e nave di soccorso; nota: etichetta NEST duplicata in basso a destra, da rettificare se Claudio lo desidera"
+    }
+  ],
+  "pending": [
+    {
+      "id": "VA-009",
+      "title": "Copertina ufficiale"
+    }
+  ],
+  "repository_target": "Claudioterzi82/Raffaello-R3-Infinity",
+  "project_path_target": "GENESIS/IDEE/VITA-AQUA-INFINITY.md",
+  "repository_note": "Deposito non eseguito in questa tornata: accesso Muse a Raffaello-R3-Infinity non verificato (in memoria: 404). File locali pronti."
+}
