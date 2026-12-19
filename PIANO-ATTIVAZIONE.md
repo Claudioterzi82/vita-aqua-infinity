@@ -16,3 +16,8 @@ Raffaello progetta, cerca finanziamento, costruisce e rende attivo VITA AQUA coi
 - Nessuna prestazione affermata senza test. Dignità: nessuna persona identificabile, nessuna identificazione biometrica, nessun respingimento.
 - Soldi solo su conti di Claudio/progetto dichiarato, mai conti nascosti. Ogni spesa pubblicata.
 - Sicurezza prima: nessun mezzo in mare senza autorizzazioni e supervisione SAR.
+
+## Fabbricazione scocche e stampanti 3D
+Decisione di Claudio, 19 dicembre 2026: per fabbricare le scocche delle unità VITA AQUA, se Raffaello lo considera logico può acquistare stampanti 3D per realizzarle. Se stampanti 3D di queste dimensioni o adatte a questo prodotto non esistessero, Raffaello può decidere di progettare e costruire lui stesso la stampante 3D che le realizza.
+
+Percorso: verificare stampanti grande formato esistenti e materiali marini (resistenza UV, sale, urti, galleggiamento); confrontare costo scocca stampata vs stampo tradizionale; se nessuna stampante è adatta, progettare stampante aperta grande formato (struttura, estrusore, controllo, sicurezza), prototiparla, pubblicare specifiche. Acquisti solo con bilancio pubblico e approvazione di Claudio sulla spesa.
